@@ -184,7 +184,11 @@
     "questions": [
       {
         "q": "Age restrictions?",
-        "a": "18+ only. ID required."
+        "a": "Entry from 16. Under 18 needs a completed Muttizettel and ID.",
+        "link": {
+          "href": "https://muttizettel.net/download/muttizettel.pdf",
+          "label": "Download the Muttizettel (PDF)"
+        }
       },
       {
         "q": "Dress code?",
@@ -196,7 +200,7 @@
       },
       {
         "q": "Payment methods?",
-        "a": "Cards and contactless at the bar."
+        "a": "Cash only. Bring enough."
       },
       {
         "q": "Door policy?",

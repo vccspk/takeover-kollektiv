@@ -163,7 +163,7 @@ export async function generateMetadata({
         `${clubInfo.socialMedia.linktree}`,
       ],
       rating: "mature",
-      audience: "18+",
+      audience: "16+",
       language: lang,
       "content-language": lang,
       "format-detection": "telephone=yes, address=yes, email=yes",

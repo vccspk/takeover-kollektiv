@@ -8,19 +8,36 @@ import { use } from "react";
 
 type Props = { params: Promise<{ lang: Locale }> };
 
+type FaqItem = {
+  q: string;
+  a: string;
+  /** Optional resource for answers that point somewhere, e.g. the Muttizettel form. */
+  link?: { href: string; label: string };
+};
+
 export default function FaqPage({ params }: Props) {
   const { lang } = use(params);
 
   const dict = getDictionaryClient(lang);
-  const faqs = dict?.faq?.questions || [
-    { q: "Age restrictions?", a: "18+ only. ID required." },
-    { q: "Dress code?", a: "Smart casual. No sportswear." },
+  const faqs: FaqItem[] = dict?.faq?.questions || [
+    {
+      q: "Age restrictions?",
+      a: "Entry from 16. Under 18 needs a completed Muttizettel and ID.",
+      link: {
+        href: "https://muttizettel.net/download/muttizettel.pdf",
+        label: "Download the Muttizettel (PDF)",
+      },
+    },
+    { q: "Dress code?", a: "Wear what you dance in." },
     {
       q: "Refunds?",
-      a: "Tickets are non-refundable unless event is canceled.",
+      a: "Tickets are non-refundable unless the event is canceled.",
     },
-    { q: "Payment methods?", a: "Cards and contactless accepted at the bar." },
-    { q: "Door policy?", a: "Management reserves the right of admission." },
+    { q: "Payment methods?", a: "Cash only. Bring enough." },
+    {
+      q: "Door policy?",
+      a: "The door decides. Be decent to the crowd and the crew.",
+    },
   ];
 
   return (
@@ -41,7 +58,7 @@ export default function FaqPage({ params }: Props) {
 
       {/* Accordion */}
       <section>
-        {faqs.map((f: { q: string; a: string }, i: number) => (
+        {faqs.map((f: FaqItem, i: number) => (
           <motion.details
             key={i}
             initial={{ opacity: 0, y: 14 }}
@@ -78,6 +95,16 @@ export default function FaqPage({ params }: Props) {
 
             <div className="border-primary/10 border-b border-r p-5 py-3 text-sm text-neutral-300 sm:px-5">
               {f.a}
+              {f.link && (
+                <a
+                  href={f.link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2 inline-block text-[color:var(--primary)] underline underline-offset-4 transition-opacity hover:opacity-70"
+                >
+                  {f.link.label}
+                </a>
+              )}
             </div>
           </motion.details>
         ))}

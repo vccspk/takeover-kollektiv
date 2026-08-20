@@ -184,7 +184,11 @@
     "questions": [
       {
         "q": "Altersbeschränkung?",
-        "a": "Nur 18+. Ausweis mitbringen."
+        "a": "Einlass ab 16. Unter 18 nur mit ausgefülltem Muttizettel und Ausweis.",
+        "link": {
+          "href": "https://muttizettel.net/download/muttizettel.pdf",
+          "label": "Muttizettel herunterladen (PDF)"
+        }
       },
       {
         "q": "Dresscode?",
@@ -196,7 +200,7 @@
       },
       {
         "q": "Zahlungsmethoden?",
-        "a": "Karte und kontaktlos an der Bar."
+        "a": "Nur Bargeld. Bring genug mit."
       },
       {
         "q": "Einlass?",
