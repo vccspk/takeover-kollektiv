@@ -7,21 +7,38 @@ import { clubInfo } from "@/lib/data/club-info";
 type IconProps = React.SVGAttributes<SVGSVGElement>;
 
 export const SocialLinks: React.FC<{ size?: number }> = ({ size = 20 }) => {
-  const socialItems: { href: string; Icon: React.FC<IconProps> }[] = [
-    { href: clubInfo.socialMedia.instagram, Icon: Instagram },
-    { href: clubInfo.socialMedia.tiktok, Icon: TikTokIcon },
-    { href: clubInfo.socialMedia.whatsapp, Icon: WhatsAppIcon },
-    { href: clubInfo.socialMedia.linktree, Icon: LinktreeIcon },
+  const socialItems: {
+    href: string;
+    Icon: React.FC<IconProps>;
+    label: string;
+  }[] = [
+    {
+      href: clubInfo.socialMedia.instagram,
+      Icon: Instagram,
+      label: "Instagram",
+    },
+    { href: clubInfo.socialMedia.tiktok, Icon: TikTokIcon, label: "TikTok" },
+    {
+      href: clubInfo.socialMedia.whatsapp,
+      Icon: WhatsAppIcon,
+      label: "WhatsApp",
+    },
+    {
+      href: clubInfo.socialMedia.linktree,
+      Icon: LinktreeIcon,
+      label: "Linktree",
+    },
   ];
 
   return (
     <ul className="flex gap-3">
-      {socialItems.map((item, index) => (
-        <li key={index}>
+      {socialItems.map((item) => (
+        <li key={item.label}>
           <a
             href={item.href}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={item.label}
             className="transition-opacity duration-200 hover:opacity-70"
           >
             <item.Icon width={size} height={size} />
