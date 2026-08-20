@@ -1,0 +1,213 @@
+{
+  "navigation": {
+    "home": "Startseite",
+    "events": "Events",
+    "gallery": "Galerie",
+    "news": "News",
+    "about": "Über uns",
+    "faq": "FAQ",
+    "contact": "Kontakt",
+    "address": "Adresse",
+    "more": "Mehr",
+    "privacy": "Datenschutz",
+    "terms": "AGB"
+  },
+  "hero": {
+    "title": "Takeover Kollektiv",
+    "subtitle": "Rave-Kollektiv, Techno-Nächte in ganz Deutschland",
+    "description": "Angefangen haben wir in Aschaffenburg, heute raven wir überall dort, wo wir den Schlüssel bekommen: Lagerhallen, Keller, Wälder, Open Airs. Live-Acts, Gast-DJs und Sets, die laufen, bis der Raum leer ist.",
+    "cta": "Events ansehen",
+    "address": "Aschaffenburg, und da, wo der nächste Rave landet",
+    "texts": {
+      "afterDark": "After Dark",
+      "neonHeart": "Neon Heart",
+      "midnightRhythm": "Midnight Rhythm",
+      "noSleepClub": "No Sleep Club"
+    }
+  },
+  "events": {
+    "title": "Kommende Events",
+    "subtitle": "Live-Acts · Gast-DJs · Wechselnde Locations",
+    "viewAll": "Alle anzeigen",
+    "noEvents": "Keine kommenden Events",
+    "bookTickets": "Tickets kaufen",
+    "moreInfo": "Mehr Infos",
+    "date": "Datum",
+    "time": "Zeit",
+    "price": "Preis",
+    "toggleView": "Ansicht wechseln",
+    "switchToList": "Zur Liste",
+    "switchToGrid": "Zum Grid",
+    "listView": "Listenansicht",
+    "gridView": "Grid-Ansicht",
+    "eventNotFound": "Event nicht gefunden.",
+    "freeEntry": "Kostenloser Eintritt",
+    "generalAdmission": "General Admission",
+    "nextEvents": "Nächste Events",
+    "noEventsAvailable": "Keine Events verfügbar",
+    "featuredArtists": "Line-up",
+    "artists": "Artists",
+    "dressCode": "Dresscode",
+    "ageLimit": "Altersbeschränkung",
+    "minAge": "Mindestalter",
+    "noAgeRestrictions": "Keine Altersbeschränkung",
+    "music": "Musik",
+    "genres": "Genres",
+    "entry": "Einlass",
+    "paidEntry": "Kostenpflichtiger Eintritt",
+    "bar": "Bar",
+    "barAvailable": "Bar vor Ort",
+    "cocktailsBeerSoftDrinks": "Cocktails, Bier, Soft Drinks, Snacks",
+    "location": "Location",
+    "tickets": "Tickets",
+    "limited": "Limitiert",
+    "priceFrom": "Ab:",
+    "buyTickets": "Tickets kaufen",
+    "noTicketNeeded": "Kein Ticket nötig",
+    "welcomeMessage": "Komm einfach vorbei, die Tür steht offen.",
+    "moreEvents": "Mehr Events",
+    "allEvents": "Alle Events",
+    "doorsOpen": "Türen öffnen",
+    "doors": "Türen",
+    "days": "Tage",
+    "hours": "Std",
+    "min": "Min",
+    "sec": "Sek",
+    "startsAt": "Startet um",
+    "liveNow": "Läuft gerade",
+    "eventEnded": "Event beendet",
+    "pastEvent": "Vergangenes Event",
+    "casual": "Casual",
+    "band": "Band",
+    "dj": "DJ",
+    "aboutThisEvent": "Über dieses Event",
+    "buyTicket": "Kaufen",
+    "free": "Kostenlos"
+  },
+  "gallery": {
+    "title": "Galerie",
+    "subtitle": "Bilder von vergangenen Raves",
+    "viewMore": "Mehr anzeigen",
+    "noImages": "Noch keine Bilder"
+  },
+  "news": {
+    "title": "News",
+    "subtitle": "Line-ups, Locations, Ankündigungen.",
+    "latest": "Neueste",
+    "readMore": "Mehr lesen",
+    "backToList": "Zurück zur Liste",
+    "back": "Zurück",
+    "notFound": "News nicht gefunden",
+    "notFoundDescription": "Diese News konnten wir nicht finden."
+  },
+  "about": {
+    "title": "Über uns",
+    "subtitle": "Wer wir sind",
+    "description": "Takeover Kollektiv besorgt den Raum, die Anlage und das Line-up und überlässt die Nacht dann denen, die kommen. Lagerhallen, Keller, Wälder, Open Airs: Jede Location gibt dem Rave eine andere Form. Gleich bleiben der Sound und die Leute, die dafür wiederkommen.",
+    "slogan": "After Dark · Neon Heart · No Sleep Club",
+    "residents": "Residents",
+    "resident": "Resident",
+    "gallery": {
+      "title": "Auf unseren Raves",
+      "subtitle": "Letzte Nächte"
+    },
+    "testimonials": {
+      "title": "Was unsere Raver sagen",
+      "subtitle": "Nach den letzten Raves an uns geschickt",
+      "reviews": [
+        {
+          "company": "@lena_b",
+          "name": "Lena Brandt",
+          "title": "Stammgast",
+          "quote": "Egal wo sie auflegen, der Raum füllt sich und bleibt voll. Eine schlechte Nacht hatte ich da noch nie."
+        },
+        {
+          "company": "@max_dj",
+          "name": "Max Wagner",
+          "title": "DJ & Produzent",
+          "quote": "Anlage sitzt, und die Crew weiß, wie man einen Raum fährt. Entspannteste Buchung dieses Jahr."
+        },
+        {
+          "company": "@julia_music",
+          "name": "Julia Wiśniewska",
+          "title": "Musikliebhaberin",
+          "quote": "Ich gehe hin, sobald ein Datum steht. Die Hälfte meiner Freunde habe ich auf dem Dancefloor kennengelernt."
+        },
+        {
+          "company": "@tom_events",
+          "name": "Tom Kowalczyk",
+          "title": "Event-Organisator",
+          "quote": "Die fahren eine saubere Nacht. Um drei fällt da nichts auseinander."
+        }
+      ]
+    },
+    "playlist": {
+      "title": "Takeover Kollektiv Playlist",
+      "subtitle": "Was bei uns gerade läuft"
+    }
+  },
+  "footer": {
+    "address": "Hauptstraße 1<br>63739 Aschaffenburg",
+    "phone": "Tel:",
+    "email": "info@takeover-kollektiv.com",
+    "followUs": "Folge uns",
+    "rights": "© 2026 Takeover Kollektiv. Alle Rechte vorbehalten."
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Etwas ist schiefgelaufen",
+    "tryAgain": "Erneut versuchen",
+    "close": "Schließen",
+    "open": "Öffnen",
+    "menu": "Menü",
+    "language": "Sprache",
+    "followUs": "Folge uns"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Schreib uns",
+    "email": "E-Mail",
+    "form": {
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "subject": "Betreff",
+      "message": "Nachricht",
+      "send": "Senden",
+      "sending": "Wird gesendet...",
+      "sent": "Gesendet",
+      "error": "Senden fehlgeschlagen"
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Was am häufigsten gefragt wird",
+    "questions": [
+      {
+        "q": "Altersbeschränkung?",
+        "a": "Nur 18+. Ausweis mitbringen."
+      },
+      {
+        "q": "Dresscode?",
+        "a": "Zieh an, worin du tanzen kannst."
+      },
+      {
+        "q": "Rückerstattung?",
+        "a": "Tickets sind nicht erstattungsfähig, außer das Event fällt aus."
+      },
+      {
+        "q": "Zahlungsmethoden?",
+        "a": "Karte und kontaktlos an der Bar."
+      },
+      {
+        "q": "Einlass?",
+        "a": "Die Tür entscheidet. Sei anständig zur Crowd und zur Crew."
+      }
+    ]
+  },
+  "hire": {
+    "title": "Buch das Takeover Kollektiv für dein nächstes Event",
+    "subtitle": "Rave- und Event-Produktion",
+    "description": "Wir bringen den Rave zu dir. Sound, Licht, Line-up und Tür: Das machen wir komplett, in der Lagerhalle, beim Open Air oder auf einer privaten Party. Sag uns Raum und Datum, wir sagen dir, was passt.",
+    "cta": "Kontaktiere uns"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules
+.next
+.git
+# Never upload real credentials — the demo runs on public vars only.
+.env
+.env.*
+!.env.example
